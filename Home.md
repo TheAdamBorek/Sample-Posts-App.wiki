@@ -1,1 +1,1 @@
-[link](../../issues/1)
+[link](../issues/8)
